@@ -1,0 +1,44 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 1 introduces Why Data Warehouses Exist (OLTP vs. OLAP) completely from scratch.
+We combine intuitive visual whiteboard explanations with real-world hands-on practice step by step.
+
+What you will learn in this chapter:
+- Even with zero database background, you can understand why apps separate live traffic from reports
+- A database table is simply a grid of columns (fields) and rows (individual records)
+- Live apps split data into many small tables: Customers, Addresses, Reviews, Orders
+- OLAP (Online Analytical Processing) is built specifically for reporting and fast totals
+- Even if you write SELECT first, SQL executes FROM → WHERE → GROUP BY → HAVING → SELECT
+
+Chapters:
+00:00 Why Apps Need Two Databases
+01:45 Tables, Rows & Live Database Pages (OLTP)
+03:26 Recombining Data & Why Analytics Struggles on OLTP
+04:58 Inside OLAP: Columnstore vs. Rowstore Data Pages
+06:35 How Analytical SQL Works Step-by-Step on a Warehouse
+08:04 Where Informatica & ETL Sit in Real Companies
+09:28 OLTP vs. OLAP Side-by-Side Comparison Cheat Sheet
+10:53 Core Takeaways, Next Chapter & Subscribe
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS customers_table (id INT, name VARCHAR(100), country VARCHAR(100), score INT);
+INSERT INTO customers_table (id, name, country, score) VALUES (1, 'Maria', 'Germany', 350), (2, 'John', 'USA', 900), (3, 'Georg', 'UK', 750), (4, 'Martin', 'Germany', 500), (5, 'Peter', 'USA', 0);
+CREATE TABLE IF NOT EXISTS customers (id INT, name VARCHAR(100), country VARCHAR(100));
+INSERT INTO customers (id, name, country) VALUES (1, 'Maria', 'DE'), (2, 'John', 'USA'), (3, 'Georg', 'UK');
+CREATE TABLE IF NOT EXISTS addresses (cust_id INT, city VARCHAR(100));
+INSERT INTO addresses (cust_id, city) VALUES (1, 'Berlin'), (2, 'Austin'), (3, 'London');
+-- 2. Practice Queries
+SELECT country, SUM(score)
+FROM 3_years_orders
+GROUP BY country;
+SELECT COUNT(*) FROM Customers
+WHERE Status = 'Active';
+SELECT Country, SUM(Score) AS total_score;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

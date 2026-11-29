@@ -1,0 +1,39 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 16 focuses on Data Loading Strategies (Truncate, Merge, Append).
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Idempotent pipelines produce identical results even if executed multiple times
+- MERGE handles inserts and updates cleanly in one atomic SQL operation
+- Late-arriving facts use temporary Unknown (-1) dimension keys until real dimension rows arrive
+- Partitioned DELETE + INSERT is often faster than giant full-table MERGEs
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+01:56 Core Concept & Mental Model
+03:27 Step-by-Step Syntax & Execution
+05:08 Row-by-Row Visual Trace
+06:35 Engine Internals & Edge Cases
+07:49 Real-World Business Workflow
+09:10 Common Mistakes & Best Practices
+10:23 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS staging_batch (ord_id INT, status VARCHAR(100), amt INT);
+INSERT INTO staging_batch (ord_id, status, amt) VALUES (901, 'SHIPPED', 120), (902, 'NEW', 85);
+CREATE TABLE IF NOT EXISTS target_fact_orders (ord_id INT, status VARCHAR(100), action VARCHAR(100));
+INSERT INTO target_fact_orders (ord_id, status, action) VALUES (901, 'SHIPPED', 'Updated'), (902, 'NEW', 'Inserted');
+-- 2. Practice Queries
+MERGE INTO fact_orders t USING stg_orders s
+ON t.order_id = s.order_id
+WHEN MATCHED THEN UPDATE SET t.status = s.status
+WHEN NOT MATCHED THEN INSERT VALUES (...);
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

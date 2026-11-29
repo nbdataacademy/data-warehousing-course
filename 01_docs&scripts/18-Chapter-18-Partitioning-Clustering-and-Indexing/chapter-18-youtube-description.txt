@@ -1,0 +1,39 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 18 focuses on Partitioning, Clustering & Indexing.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Partitioning divides massive tables into independent slices, usually by date
+- Clustering co-locates frequently filtered keys inside micro-partitions
+- Partition pruning skips entire years or months of data before reading a single byte
+- Avoid wrapping date partition columns inside functions in WHERE clauses
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:05 Core Concept & Mental Model
+03:33 Step-by-Step Syntax & Execution
+05:10 Row-by-Row Visual Trace
+06:41 Engine Internals & Edge Cases
+07:54 Real-World Business Workflow
+09:09 Common Mistakes & Best Practices
+10:22 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS sales_partitions (partition VARCHAR(100), date_range DATE, scanned VARCHAR(100));
+INSERT INTO sales_partitions (partition, date_range, scanned) VALUES ('P_2024', '2024-01..12', 'SKIPPED'), ('P_2025', '2025-01..12', 'SKIPPED'), ('P_2026', '2026-01..12', 'SCANNED');
+CREATE TABLE IF NOT EXISTS scan_cost_comparison (query VARCHAR(100), partitions_hit VARCHAR(100), cost VARCHAR(100));
+INSERT INTO scan_cost_comparison (query, partitions_hit, cost) VALUES ('Unpartitioned', '36 months', 'High'), ('Partitioned', '1 month', '97% Lower');
+-- 2. Practice Queries
+SELECT region, SUM(sales)
+FROM fact_sales
+WHERE order_date BETWEEN '2026-01-01' AND '2099-12-31'
+GROUP BY region; -- Prunes 2024 & 2025!;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

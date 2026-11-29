@@ -1,0 +1,37 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 11 focuses on Slowly Changing Dimensions (SCD Type 0, 1, 2).
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- SCD Type 0 leaves attributes immutable; Type 1 overwrites history in place
+- SCD Type 2 preserves full history by expiring the previous version and inserting a new row
+- Every SCD Type 2 version gets a unique Surrogate Key so Fact rows stay locked to the right era
+- Query current snapshots quickly with WHERE is_current = 'Y'
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:05 Core Concept & Mental Model
+03:39 Step-by-Step Syntax & Execution
+05:27 Row-by-Row Visual Trace
+06:53 Engine Internals & Edge Cases
+08:09 Real-World Business Workflow
+09:34 Common Mistakes & Best Practices
+10:52 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS dim_customer (sk INT, id VARCHAR(100), city VARCHAR(100), eff_from DATE, curr VARCHAR(100));
+INSERT INTO dim_customer (sk, id, city, eff_from, curr) VALUES (101, 'C1', 'Mumbai', '2024-01-01', 'N'), (102, 'C1', 'Pune', '2026-06-01', 'Y');
+-- 2. Practice Queries
+-- 1. Expire old row:
+UPDATE dim_customer SET end_dt=TODAY, is_curr='N' WHERE sk=101;
+-- 2. Insert new version:
+INSERT INTO dim_customer VALUES (102,'C1','Pune',TODAY,'9999-12-31','Y');
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

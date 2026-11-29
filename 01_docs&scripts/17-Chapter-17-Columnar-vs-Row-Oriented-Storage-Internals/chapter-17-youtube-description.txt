@@ -1,0 +1,37 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 17 focuses on Columnar vs. Row-Oriented Storage Internals.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Rowstore excels at fetching or updating one single customer record quickly
+- Columnar storage excels at scanning millions of values in 2 or 3 columns for analytics
+- Similar values side-by-side enable massive Dictionary and Run-Length compression
+- Never run SELECT * on wide columnar tables in production dashboards
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:00 Core Concept & Mental Model
+03:29 Step-by-Step Syntax & Execution
+05:08 Row-by-Row Visual Trace
+06:39 Engine Internals & Edge Cases
+07:53 Real-World Business Workflow
+09:09 Common Mistakes & Best Practices
+10:24 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS rowstore_vs_columnar (storage VARCHAR(100), reads_for_sum VARCHAR(100), compression VARCHAR(100));
+INSERT INTO rowstore_vs_columnar (storage, reads_for_sum, compression) VALUES ('Rowstore', 'All 50 cols', 'Low'), ('Columnar', 'Only 1 col', '10x Higher');
+-- 2. Practice Queries
+SELECT Country, SUM(Score)
+FROM Customers;  -- Scans ONLY 2 columns!
+-- Dictionary encoding: [USA, India, USA]
+-- Micro-partition min/max skips 95% blocks;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

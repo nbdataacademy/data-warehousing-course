@@ -1,0 +1,39 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 19 focuses on OLAP Operations & Multi-Dimensional Cubes.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- The 5 core OLAP operations are Roll-Up, Drill-Down, Slice, Dice, and Pivot
+- Roll-Up aggregates up hierarchies like City → State → Country
+- SQL GROUP BY ROLLUP and CUBE generate multi-level subtotals in a single query
+- Modern cloud warehouses deliver cube-like speed directly over Star Schemas
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:00 Core Concept & Mental Model
+03:33 Step-by-Step Syntax & Execution
+05:14 Row-by-Row Visual Trace
+06:46 Engine Internals & Edge Cases
+08:01 Real-World Business Workflow
+09:18 Common Mistakes & Best Practices
+10:33 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS sales_cube_grid (year INT, region VARCHAR(100), cat VARCHAR(100), sales INT);
+INSERT INTO sales_cube_grid (year, region, cat, sales) VALUES (2026, 'South', 'Laptop', 5000), (2026, 'North', 'Phone', 3200), (2026, 'South', 'Phone', 2800);
+CREATE TABLE IF NOT EXISTS rollup_summary_grid (region VARCHAR(100), cat VARCHAR(100), sum_sales INT);
+INSERT INTO rollup_summary_grid (region, cat, sum_sales) VALUES ('South', 'Laptop', 5000), ('South', 'ALL', 7800), ('ALL', 'ALL', 11000);
+-- 2. Practice Queries
+-- Roll-up & Subtotals in SQL:
+SELECT region, cat, SUM(sales)
+FROM fact_sales
+GROUP BY ROLLUP(region, cat);
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

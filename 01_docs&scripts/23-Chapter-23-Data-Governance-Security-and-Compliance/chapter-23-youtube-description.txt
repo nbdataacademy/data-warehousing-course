@@ -1,0 +1,39 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 23 focuses on Data Governance, Security & Compliance.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Role-Based Access Control grants privileges to job roles rather than individual logins
+- Column-level masking protects emails, phones, and SSNs without duplicating tables
+- Row-level security restricts multi-region or multi-tenant data automatically per viewer
+- Strong governance builds trust and satisfies GDPR, HIPAA, and SOC2 audits
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+01:56 Core Concept & Mental Model
+03:27 Step-by-Step Syntax & Execution
+05:09 Row-by-Row Visual Trace
+06:41 Engine Internals & Edge Cases
+07:55 Real-World Business Workflow
+09:13 Common Mistakes & Best Practices
+10:27 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS pii_protection_views (role VARCHAR(100), email_seen VARCHAR(100), region_seen VARCHAR(100));
+INSERT INTO pii_protection_views (role, email_seen, region_seen) VALUES ('Admin/ETL', 'priya@mail.com', 'All Regions'), ('Analyst', 'p***@mail.com', 'South Only');
+CREATE TABLE IF NOT EXISTS governance_controls (control VARCHAR(100), protects VARCHAR(100), layer VARCHAR(100));
+INSERT INTO governance_controls (control, protects, layer) VALUES ('RBAC', 'Table access', 'Database'), ('Masking', 'Phone / Email', 'Column'), ('Row Policy', 'Tenant / Geo', 'Row');
+-- 2. Practice Queries
+CREATE MASKING POLICY mask_email AS (val STRING)
+RETURNS STRING → CASE
+  WHEN CURRENT_ROLE() = 'ADMIN' THEN val
+  ELSE CONCAT('***@', SPLIT_PART(val,'@',2)) END;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

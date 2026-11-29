@@ -1,0 +1,39 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 22 focuses on Data Quality, Validation & Reconciliation.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- A green pipeline run does not guarantee accurate data—always reconcile totals
+- Check completeness (counts), accuracy (sums), uniqueness (keys), and freshness (timestamps)
+- Verify zero orphan foreign keys between Facts and Dimensions
+- Pause downstream BI refreshes automatically when critical quality checks fail
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:01 Core Concept & Mental Model
+03:30 Step-by-Step Syntax & Execution
+05:07 Row-by-Row Visual Trace
+06:43 Engine Internals & Edge Cases
+07:57 Real-World Business Workflow
+09:12 Common Mistakes & Best Practices
+10:25 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS reconciliation_check (check_name VARCHAR(100), source_val VARCHAR(100), dwh_val VARCHAR(100));
+INSERT INTO reconciliation_check (check_name, source_val, dwh_val) VALUES ('Row Count', '12,450', '12,450'), ('Total Sales', '984,200.00', '984,200.00'), ('Null Keys', 0, 0);
+CREATE TABLE IF NOT EXISTS validation_scorecard (test VARCHAR(100), result VARCHAR(100), action VARCHAR(100));
+INSERT INTO validation_scorecard (test, result, action) VALUES ('Count Match', 'PASS', 'Publish Gold'), ('Sum Match', 'PASS', 'Notify Slack'), ('Orphan FK', '0 found', 'Clean');
+-- 2. Practice Queries
+SELECT COUNT(*) cnt, SUM(net_amt) total
+FROM stg_orders
+EXCEPT
+SELECT COUNT(*) cnt, SUM(net_amt) total FROM fact_orders;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

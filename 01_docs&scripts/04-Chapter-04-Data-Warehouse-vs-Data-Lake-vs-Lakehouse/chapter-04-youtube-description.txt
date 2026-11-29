@@ -1,0 +1,36 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 4 focuses on Data Warehouse vs. Data Lake vs. Lakehouse.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Data Warehouses use schema-on-write for ultra-fast, trusted SQL analytics
+- Data Lakes store structured and unstructured files cheaply using schema-on-read
+- Lakehouses bring ACID transactions, indexing, and SQL speed onto cloud object storage
+- Bronze, Silver, and Gold medallion layers keep pipelines clean and auditable
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:02 Core Concept & Mental Model
+03:32 Step-by-Step Syntax & Execution
+05:13 Row-by-Row Visual Trace
+06:53 Engine Internals & Edge Cases
+08:07 Real-World Business Workflow
+09:28 Common Mistakes & Best Practices
+10:43 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS incoming_mixed_data (source VARCHAR(100), format VARCHAR(100), schema VARCHAR(100));
+INSERT INTO incoming_mixed_data (source, format, schema) VALUES ('Orders DB', 'Rows/Cols', 'Strict'), ('App Logs', 'JSON', 'Flexible'), ('Support', 'Audio/PDF', 'Unstructured');
+CREATE TABLE IF NOT EXISTS storage_selection_matrix (platform VARCHAR(100), best_for VARCHAR(100), governance VARCHAR(100));
+INSERT INTO storage_selection_matrix (platform, best_for, governance) VALUES ('Warehouse', 'BI & Finance SQL', 'High'), ('Data Lake', 'Raw ML & Logs', 'Low'), ('Lakehouse', 'Unified BI + AI', 'High');
+-- 2. Practice Queries
+SELECT * FROM incoming_mixed_data;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

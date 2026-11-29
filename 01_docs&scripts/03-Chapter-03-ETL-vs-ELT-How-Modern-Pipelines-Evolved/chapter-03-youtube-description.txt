@@ -1,0 +1,39 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 3 focuses on ETL vs. ELT: How Modern Pipelines Evolved.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- ETL transforms data in transit on servers like Informatica before writing to the warehouse
+- ELT loads raw files into cloud warehouses like Snowflake first and transforms using SQL/dbt
+- ETL shines for strict PII masking before storage; ELT shines for elastic cloud SQL scale
+- Both approaches still enforce testing, deduplication, and clean data modeling
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:20 Core Concept & Mental Model
+03:54 Step-by-Step Syntax & Execution
+05:41 Row-by-Row Visual Trace
+07:18 Engine Internals & Edge Cases
+08:33 Real-World Business Workflow
+09:54 Common Mistakes & Best Practices
+11:09 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS raw_store_events (id INT, raw_amt INT, curr VARCHAR(100));
+INSERT INTO raw_store_events (id, raw_amt, curr) VALUES (1, 8300, 'INR'), (2, 100, 'USD'), (3, NULL, 'INR');
+CREATE TABLE IF NOT EXISTS unified_clean_table (id INT, usd_amt DECIMAL(10, 2), mode VARCHAR(100));
+INSERT INTO unified_clean_table (id, usd_amt, mode) VALUES (1, 100.00, 'Clean'), (2, 100.00, 'Clean'), (3, 0.00, 'Defaulted');
+-- 2. Practice Queries
+-- ETL: Extract → Informatica → Load
+-- ELT: Extract → Load Raw → SQL/dbt
+SELECT id, COALESCE(raw_amt,0) AS amt
+FROM raw_events;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

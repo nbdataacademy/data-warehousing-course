@@ -1,0 +1,37 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 24 focuses on End-to-End Case Study 1: E-Commerce DWH.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- E-commerce warehouses model line-item facts linked to Date, Customer (SCD2), and Product
+- Silver pipelines deduplicate retries and standardize currencies before Gold loading
+- Tracking cancellations and returns separately keeps Gross vs Net Revenue transparent
+- Reconciliation checks confirm every checkout order reaches Power BI accurately
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:05 Core Concept & Mental Model
+03:36 Step-by-Step Syntax & Execution
+05:20 Row-by-Row Visual Trace
+06:52 Engine Internals & Edge Cases
+08:07 Real-World Business Workflow
+09:29 Common Mistakes & Best Practices
+10:46 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS raw_e_commerce_sources (source VARCHAR(100), grain VARCHAR(100), refresh VARCHAR(100));
+INSERT INTO raw_e_commerce_sources (source, grain, refresh) VALUES ('Orders', 'Order Line', 'Hourly CDC'), ('Customers', 'Customer ID', 'SCD Type 2'), ('Products', 'SKU', 'Daily');
+-- 2. Practice Queries
+fact_order_items (date_sk, cust_sk, prod_sk, qty, net_amt)
+  JOIN dim_customer (SCD Type 2 history)
+  JOIN dim_product  (Category, Brand)
+  JOIN dim_date     (Calendar & Fiscal);
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

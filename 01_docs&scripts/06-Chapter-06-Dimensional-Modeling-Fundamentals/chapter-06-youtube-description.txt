@@ -1,0 +1,36 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 6 focuses on Dimensional Modeling Fundamentals.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Facts store measurable numeric events (sales, clicks, quantities); Dimensions store descriptive context
+- Grain defines exactly what one single row in a Fact table represents
+- Always design at the lowest atomic grain so analysts can slice and roll up freely
+- Mixing grains inside one Fact table causes silent double-counting bugs in SUM()
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:00 Core Concept & Mental Model
+03:28 Step-by-Step Syntax & Execution
+05:09 Row-by-Row Visual Trace
+06:41 Engine Internals & Edge Cases
+07:54 Real-World Business Workflow
+09:14 Common Mistakes & Best Practices
+10:27 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS raw_order_receipt (ord INT, cust VARCHAR(100), item VARCHAR(100), qty INT, amt INT);
+INSERT INTO raw_order_receipt (ord, cust, item, qty, amt) VALUES (501, 'Kiran', 'Laptop', 1, 900), (501, 'Kiran', 'Mouse', 2, 40), (502, 'Meera', 'Desk', 1, 350);
+CREATE TABLE IF NOT EXISTS modeled_fact_grain (ord_id INT, line INT, prod_sk VARCHAR(100), qty INT, amt INT);
+INSERT INTO modeled_fact_grain (ord_id, line, prod_sk, qty, amt) VALUES (501, 1, 'P-10', 1, 900), (501, 2, 'P-22', 2, 40), (502, 1, 'P-35', 1, 350);
+-- 2. Practice Queries
+SELECT * FROM raw_order_receipt;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

@@ -1,0 +1,37 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 26 focuses on Connecting DWH to Informatica, SQL, Snowflake & dbt.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Data Warehousing principles remain identical across on-prem and cloud stacks
+- SQL is the non-negotiable foundation behind Informatica pushdown, Snowflake, and dbt
+- Informatica excels at enterprise integration while dbt excels at SQL-first cloud modeling
+- You are now ready to dive into the Informatica, SQL Course, and Snowflake/dbt playlists
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:19 Core Concept & Mental Model
+03:49 Step-by-Step Syntax & Execution
+05:35 Row-by-Row Visual Trace
+07:17 Engine Internals & Edge Cases
+08:33 Real-World Business Workflow
+10:02 Common Mistakes & Best Practices
+11:18 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS modern_data_stack_map (layer VARCHAR(100), classic_tool VARCHAR(100), cloud_tool VARCHAR(100));
+INSERT INTO modern_data_stack_map (layer, classic_tool, cloud_tool) VALUES ('Ingest', 'Informatica', 'IICS / Fivetran'), ('Storage', 'Oracle / Teradata', 'Snowflake'), ('Transform', 'Mappings / SQL', 'dbt + SQL');
+-- 2. Practice Queries
+1. DWH Modeling: Star Schema, SCD2, Grain
+2. SQL Mastery: Joins, CTEs, Window, MERGE
+3. ETL/ELT: Informatica IICS + dbt Core
+4. Cloud DWH: Snowflake Micro-Partitions;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

@@ -1,0 +1,34 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 21 focuses on Metadata Management & Data Lineage.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Metadata is data about data: technical schemas plus business KPI definitions
+- Column-level lineage maps every metric from raw source app to final BI chart
+- Impact analysis shows every downstream table and report affected by a schema change
+- Good metadata eliminates endless Slack debates over which number is right
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:00 Core Concept & Mental Model
+03:29 Step-by-Step Syntax & Execution
+05:07 Row-by-Row Visual Trace
+06:38 Engine Internals & Edge Cases
+07:52 Real-World Business Workflow
+09:10 Common Mistakes & Best Practices
+10:25 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS data_catalog_entry (field VARCHAR(100), owner VARCHAR(100), sla VARCHAR(100));
+INSERT INTO data_catalog_entry (field, owner, sla) VALUES ('revenue', 'Finance Ops', 'Daily 06:00'), ('cust_sk', 'Data Eng', 'Daily 05:30');
+-- 2. Practice Queries
+SELECT * FROM data_catalog_entry;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

@@ -1,0 +1,36 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 5 focuses on Kimball vs. Inmon: Top-Down vs. Bottom-Up.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Inmon uses top-down normalized 3NF storage before creating departmental Data Marts
+- Kimball builds bottom-up dimensional Star Schemas aligned by a Bus Matrix
+- Conformed Dimensions ensure Finance and Marketing see identical Customer and Product totals
+- Modern cloud teams often blend Inmon Silver integration with Kimball Gold marts
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:06 Core Concept & Mental Model
+03:36 Step-by-Step Syntax & Execution
+05:15 Row-by-Row Visual Trace
+06:50 Engine Internals & Edge Cases
+08:05 Real-World Business Workflow
+09:22 Common Mistakes & Best Practices
+10:33 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS business_needs (goal VARCHAR(100), timeline VARCHAR(100), model VARCHAR(100));
+INSERT INTO business_needs (goal, timeline, model) VALUES ('Quick Sales BI', '4 weeks', 'Kimball'), ('Global 3NF Hub', '9 months', 'Inmon'), ('Enterprise Mix', 'Hybrid', 'Bus Matrix');
+CREATE TABLE IF NOT EXISTS methodology_comparison (approach VARCHAR(100), speed VARCHAR(100), bi_joins VARCHAR(100));
+INSERT INTO methodology_comparison (approach, speed, bi_joins) VALUES ('Kimball', 'Fast Delivery', 'Simple Star'), ('Inmon', 'Longer Setup', 'Marts Needed'), ('Hybrid', 'Balanced', 'Clean Gold');
+-- 2. Practice Queries
+SELECT * FROM business_needs;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

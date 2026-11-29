@@ -1,0 +1,33 @@
+Welcome to NB Data Academy. In this Data Warehousing playlist, we cover 26 complete chapters from zero prior knowledge to production-ready implementation.
+In this Playlist Overview video, we walk through the full course roadmap and every module and topic covered step by step.
+
+What you will learn in this overview:
+- 26 complete chapters organized from absolute zero to production
+- Stage 1 (Phase 1 · Zero-to-Basics): Chapters 1–6
+- Stage 2 (Phase 2 · Core Modeling): Chapters 7–11
+- Stage 3 (Phase 3 · Intermediate Engineering): Chapters 12–20
+- Stage 4 (Phase 4 · Production Mastery): Chapters 21–26
+
+Chapters:
+00:00 Playlist Overview & Complete 26-Chapter Roadmap
+01:04 Stage 1: Phase 1 · Zero-to-Basics (Chapters 1–6)
+03:05 Stage 2: Phase 2 · Core Modeling (Chapters 7–11)
+04:30 Stage 3: Phase 3 · Intermediate Engineering (Chapters 12–20)
+06:41 Stage 4: Phase 4 · Production Mastery (Chapters 21–26)
+08:26 How Every Chapter Is Structured (Theory + Practice)
+09:06 Playlist Roadmap Recap & Starting Chapter 1
+
+Complete 26-Chapter Roadmap:
+- Phase 1 · Zero-to-Basics (Ch 01–06): Why Data Warehouses Exist, Core Components of a Data Warehouse, ETL vs. ELT: How Modern Pipelines Evolved, Data Warehouse vs. Data Lake vs. Lakehouse, Kimball vs. Inmon: Top-Down vs. Bottom-Up, Dimensional Modeling Fundamentals
+- Phase 2 · Core Modeling (Ch 07–11): Fact Tables Deep Dive, Dimension Tables & Surrogate Keys, Star Schema vs. Snowflake Schema, Fact Constellation, Slowly Changing Dimensions
+- Phase 3 · Intermediate Engineering (Ch 12–20): Advanced SCDs, Data Vault 2.0 Architecture, Data Extraction & Change Data Capture, Data Staging, Cleansing & Standardization, Data Loading Strategies, Columnar vs. Row-Oriented Storage Internals, Partitioning, Clustering & Indexing, OLAP Operations & Multi-Dimensional Cubes, Materialized Views, Aggregations & Caching
+- Phase 4 · Production Mastery (Ch 21–26): Metadata Management & Data Lineage, Data Quality, Validation & Reconciliation, Data Governance, Security & Compliance, End-to-End Case Study 1: E-Commerce DWH, End-to-End Case Study 2: Fintech / Loan DWH, Connecting DWH to Informatica, SQL, Snowflake & dbt
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

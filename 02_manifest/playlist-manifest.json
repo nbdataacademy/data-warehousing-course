@@ -1,0 +1,738 @@
+{
+  "brand": "NB Data Academy",
+  "website": "https://nbdataacademy.com",
+  "track": "dw-core",
+  "playlistName": "Data Warehousing Playlist",
+  "platform": "PostgreSQL 16 / pgAdmin 4 · Star Schema",
+  "generatedAt": "2026-11-28T15:18:54.137Z",
+  "databaseSetupScript": "_Database-Setup/00_dwh_complete_ddl_dml_597_rows.sql",
+  "totalChapters": 27,
+  "chapters": [
+    {
+      "topicId": "dw-00",
+      "chapterNumber": 0,
+      "phase": "Video 0 · Playlist Overview",
+      "level": "Beginner",
+      "title": "Data Warehousing Playlist Overview & 26-Chapter Roadmap",
+      "coreConcepts": "Complete course roadmap: Phase 1 Foundations, Phase 2 Dimensional Modeling, Phase 3 SCD & Historical Tracking, and Phase 4 Production Architecture.",
+      "estimatedMinutes": 12,
+      "folder": "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap",
+      "notesFile": "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap/chapter-00-notes.md",
+      "youtubeDescriptionFile": "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap/chapter-00-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap/excalidraw/chapter-00-all-scenes.excalidraw",
+        "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap/excalidraw/scene-01-Playlist-Overview-and-Complete-26-Chapter-Roadmap.excalidraw",
+        "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap/excalidraw/scene-02-Stage-1-Phase-1-Zero-to-Basics-Chapters-1-6.excalidraw",
+        "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap/excalidraw/scene-03-Stage-2-Phase-2-Core-Modeling-Chapters-7-11.excalidraw",
+        "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap/excalidraw/scene-04-Stage-3-Phase-3-Intermediate-Engineering-Chapters.excalidraw",
+        "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap/excalidraw/scene-05-Stage-4-Phase-4-Production-Mastery-Chapters-21-26.excalidraw",
+        "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap/excalidraw/scene-06-How-Every-Chapter-Is-Structured-Theory-and-Practice.excalidraw",
+        "00-Video-00-Data-Warehousing-Playlist-Overview-and-26-Chapter-Roadmap/excalidraw/scene-07-Playlist-Roadmap-Recap-and-Starting-Chapter-1.excalidraw"
+      ],
+      "scripts": [],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-01",
+      "chapterNumber": 1,
+      "phase": "Phase 1 · Zero-to-Basics",
+      "level": "Beginner",
+      "title": "Why Data Warehouses Exist (OLTP vs. OLAP)",
+      "coreConcepts": "Start from zero: what tables are, why live app DBs freeze on reports, columnstore vs rowstore pages, and where Informatica + ETL sit.",
+      "estimatedMinutes": 11,
+      "folder": "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP",
+      "notesFile": "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/chapter-01-notes.md",
+      "youtubeDescriptionFile": "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/chapter-01-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/excalidraw/chapter-01-all-scenes.excalidraw",
+        "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/excalidraw/scene-01-Why-Apps-Need-Two-Databases.excalidraw",
+        "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/excalidraw/scene-02-Tables-Rows-and-Live-Database-Pages-OLTP.excalidraw",
+        "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/excalidraw/scene-03-Recombining-Data-and-Why-Analytics-Struggles-on-OLTP.excalidraw",
+        "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/excalidraw/scene-04-Inside-OLAP-Columnstore-vs-Rowstore-Data-Pages.excalidraw",
+        "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/excalidraw/scene-05-How-Analytical-SQL-Works-Step-by-Step-on-a-Warehouse.excalidraw",
+        "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/excalidraw/scene-06-Where-Informatica-and-ETL-Sit-in-Real-Companies.excalidraw",
+        "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/excalidraw/scene-07-OLTP-vs-OLAP-Side-by-Side-Comparison-Cheat-Sheet.excalidraw",
+        "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/excalidraw/scene-08-Core-Takeaways-Next-Chapter-and-Subscribe.excalidraw"
+      ],
+      "scripts": [
+        "01-Chapter-01-Why-Data-Warehouses-Exist-OLTP-vs-OLAP/scripts/chapter-01-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-02",
+      "chapterNumber": 2,
+      "phase": "Phase 1 · Zero-to-Basics",
+      "level": "Beginner",
+      "title": "Core Components of a Data Warehouse",
+      "coreConcepts": "Beginner visual walkthrough: Source systems, staging area, ETL engine (Informatica/dbt), warehouse storage, metadata, and BI reports.",
+      "estimatedMinutes": 10,
+      "folder": "02-Chapter-02-Core-Components-of-a-Data-Warehouse",
+      "notesFile": "02-Chapter-02-Core-Components-of-a-Data-Warehouse/chapter-02-notes.md",
+      "youtubeDescriptionFile": "02-Chapter-02-Core-Components-of-a-Data-Warehouse/chapter-02-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "02-Chapter-02-Core-Components-of-a-Data-Warehouse/excalidraw/chapter-02-all-scenes.excalidraw",
+        "02-Chapter-02-Core-Components-of-a-Data-Warehouse/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "02-Chapter-02-Core-Components-of-a-Data-Warehouse/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "02-Chapter-02-Core-Components-of-a-Data-Warehouse/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "02-Chapter-02-Core-Components-of-a-Data-Warehouse/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "02-Chapter-02-Core-Components-of-a-Data-Warehouse/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "02-Chapter-02-Core-Components-of-a-Data-Warehouse/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "02-Chapter-02-Core-Components-of-a-Data-Warehouse/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "02-Chapter-02-Core-Components-of-a-Data-Warehouse/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "02-Chapter-02-Core-Components-of-a-Data-Warehouse/scripts/chapter-02-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-03",
+      "chapterNumber": 3,
+      "phase": "Phase 1 · Zero-to-Basics",
+      "level": "Beginner",
+      "title": "ETL vs. ELT: How Modern Pipelines Evolved",
+      "coreConcepts": "Step-by-step comparison of traditional Informatica ETL vs cloud Snowflake + dbt ELT with simple everyday analogies.",
+      "estimatedMinutes": 10,
+      "folder": "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved",
+      "notesFile": "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/chapter-03-notes.md",
+      "youtubeDescriptionFile": "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/chapter-03-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/excalidraw/chapter-03-all-scenes.excalidraw",
+        "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "03-Chapter-03-ETL-vs-ELT-How-Modern-Pipelines-Evolved/scripts/chapter-03-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-04",
+      "chapterNumber": 4,
+      "phase": "Phase 1 · Zero-to-Basics",
+      "level": "Beginner",
+      "title": "Data Warehouse vs. Data Lake vs. Lakehouse",
+      "coreConcepts": "Structured tables vs raw files, schema-on-write vs schema-on-read, and Bronze/Silver/Gold layers made simple.",
+      "estimatedMinutes": 11,
+      "folder": "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse",
+      "notesFile": "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/chapter-04-notes.md",
+      "youtubeDescriptionFile": "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/chapter-04-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/excalidraw/chapter-04-all-scenes.excalidraw",
+        "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "04-Chapter-04-Data-Warehouse-vs-Data-Lake-vs-Lakehouse/scripts/chapter-04-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-05",
+      "chapterNumber": 5,
+      "phase": "Phase 1 · Zero-to-Basics",
+      "level": "Beginner",
+      "title": "Kimball vs. Inmon: Top-Down vs. Bottom-Up",
+      "coreConcepts": "Enterprise Data Warehouse vs Dimensional Data Marts, bus matrix, and how companies pick the right design.",
+      "estimatedMinutes": 11,
+      "folder": "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up",
+      "notesFile": "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/chapter-05-notes.md",
+      "youtubeDescriptionFile": "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/chapter-05-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/excalidraw/chapter-05-all-scenes.excalidraw",
+        "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "05-Chapter-05-Kimball-vs-Inmon-Top-Down-vs-Bottom-Up/scripts/chapter-05-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-06",
+      "chapterNumber": 6,
+      "phase": "Phase 1 · Zero-to-Basics",
+      "level": "Beginner",
+      "title": "Dimensional Modeling Fundamentals",
+      "coreConcepts": "How to read and design Facts vs Dimensions from zero, declaring grain with real shopping cart rows.",
+      "estimatedMinutes": 12,
+      "folder": "06-Chapter-06-Dimensional-Modeling-Fundamentals",
+      "notesFile": "06-Chapter-06-Dimensional-Modeling-Fundamentals/chapter-06-notes.md",
+      "youtubeDescriptionFile": "06-Chapter-06-Dimensional-Modeling-Fundamentals/chapter-06-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "06-Chapter-06-Dimensional-Modeling-Fundamentals/excalidraw/chapter-06-all-scenes.excalidraw",
+        "06-Chapter-06-Dimensional-Modeling-Fundamentals/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "06-Chapter-06-Dimensional-Modeling-Fundamentals/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "06-Chapter-06-Dimensional-Modeling-Fundamentals/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "06-Chapter-06-Dimensional-Modeling-Fundamentals/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "06-Chapter-06-Dimensional-Modeling-Fundamentals/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "06-Chapter-06-Dimensional-Modeling-Fundamentals/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "06-Chapter-06-Dimensional-Modeling-Fundamentals/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "06-Chapter-06-Dimensional-Modeling-Fundamentals/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "06-Chapter-06-Dimensional-Modeling-Fundamentals/scripts/chapter-06-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-07",
+      "chapterNumber": 7,
+      "phase": "Phase 2 · Core Modeling",
+      "level": "Beginner",
+      "title": "Fact Tables Deep Dive",
+      "coreConcepts": "Transaction, Periodic Snapshot, and Accumulating Snapshot facts; Additive, Semi-Additive, Non-Additive measures with tables.",
+      "estimatedMinutes": 11,
+      "folder": "07-Chapter-07-Fact-Tables-Deep-Dive",
+      "notesFile": "07-Chapter-07-Fact-Tables-Deep-Dive/chapter-07-notes.md",
+      "youtubeDescriptionFile": "07-Chapter-07-Fact-Tables-Deep-Dive/chapter-07-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "07-Chapter-07-Fact-Tables-Deep-Dive/excalidraw/chapter-07-all-scenes.excalidraw",
+        "07-Chapter-07-Fact-Tables-Deep-Dive/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "07-Chapter-07-Fact-Tables-Deep-Dive/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "07-Chapter-07-Fact-Tables-Deep-Dive/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "07-Chapter-07-Fact-Tables-Deep-Dive/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "07-Chapter-07-Fact-Tables-Deep-Dive/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "07-Chapter-07-Fact-Tables-Deep-Dive/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "07-Chapter-07-Fact-Tables-Deep-Dive/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "07-Chapter-07-Fact-Tables-Deep-Dive/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "07-Chapter-07-Fact-Tables-Deep-Dive/scripts/chapter-07-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-08",
+      "chapterNumber": 8,
+      "phase": "Phase 2 · Core Modeling",
+      "level": "Beginner",
+      "title": "Dimension Tables & Surrogate Keys",
+      "coreConcepts": "Why we generate integer Surrogate Keys instead of relying on source IDs; Conformed, Degenerate, Junk & Role-Playing dimensions.",
+      "estimatedMinutes": 10,
+      "folder": "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys",
+      "notesFile": "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/chapter-08-notes.md",
+      "youtubeDescriptionFile": "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/chapter-08-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/excalidraw/chapter-08-all-scenes.excalidraw",
+        "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "08-Chapter-08-Dimension-Tables-and-Surrogate-Keys/scripts/chapter-08-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-09",
+      "chapterNumber": 9,
+      "phase": "Phase 2 · Core Modeling",
+      "level": "Beginner",
+      "title": "Star Schema vs. Snowflake Schema",
+      "coreConcepts": "Visual data-grid walkthrough showing join counts, query speed, and storage trade-offs.",
+      "estimatedMinutes": 9,
+      "folder": "09-Chapter-09-Star-Schema-vs-Snowflake-Schema",
+      "notesFile": "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/chapter-09-notes.md",
+      "youtubeDescriptionFile": "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/chapter-09-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/excalidraw/chapter-09-all-scenes.excalidraw",
+        "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "09-Chapter-09-Star-Schema-vs-Snowflake-Schema/scripts/chapter-09-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-10",
+      "chapterNumber": 10,
+      "phase": "Phase 2 · Core Modeling",
+      "level": "Beginner",
+      "title": "Fact Constellation (Galaxy Schema)",
+      "coreConcepts": "Connecting Sales, Inventory, and Shipping fact tables to shared dimensions cleanly.",
+      "estimatedMinutes": 10,
+      "folder": "10-Chapter-10-Fact-Constellation-Galaxy-Schema",
+      "notesFile": "10-Chapter-10-Fact-Constellation-Galaxy-Schema/chapter-10-notes.md",
+      "youtubeDescriptionFile": "10-Chapter-10-Fact-Constellation-Galaxy-Schema/chapter-10-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "10-Chapter-10-Fact-Constellation-Galaxy-Schema/excalidraw/chapter-10-all-scenes.excalidraw",
+        "10-Chapter-10-Fact-Constellation-Galaxy-Schema/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "10-Chapter-10-Fact-Constellation-Galaxy-Schema/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "10-Chapter-10-Fact-Constellation-Galaxy-Schema/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "10-Chapter-10-Fact-Constellation-Galaxy-Schema/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "10-Chapter-10-Fact-Constellation-Galaxy-Schema/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "10-Chapter-10-Fact-Constellation-Galaxy-Schema/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "10-Chapter-10-Fact-Constellation-Galaxy-Schema/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "10-Chapter-10-Fact-Constellation-Galaxy-Schema/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "10-Chapter-10-Fact-Constellation-Galaxy-Schema/scripts/chapter-10-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-11",
+      "chapterNumber": 11,
+      "phase": "Phase 2 · Core Modeling",
+      "level": "Intermediate",
+      "title": "Slowly Changing Dimensions (SCD Type 0, 1, 2)",
+      "coreConcepts": "Tracking customer address history with start_date, end_date, and is_current flags using simple row-by-row examples.",
+      "estimatedMinutes": 12,
+      "folder": "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2",
+      "notesFile": "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/chapter-11-notes.md",
+      "youtubeDescriptionFile": "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/chapter-11-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/excalidraw/chapter-11-all-scenes.excalidraw",
+        "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "11-Chapter-11-Slowly-Changing-Dimensions-SCD-Type-0-1-2/scripts/chapter-11-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-12",
+      "chapterNumber": 12,
+      "phase": "Phase 3 · Intermediate Engineering",
+      "level": "Intermediate",
+      "title": "Advanced SCDs (Type 3, 4, 6 Hybrid)",
+      "coreConcepts": "Previous-value columns, mini-dimensions, and combining Type 1 + 2 + 3 in enterprise projects.",
+      "estimatedMinutes": 10,
+      "folder": "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid",
+      "notesFile": "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/chapter-12-notes.md",
+      "youtubeDescriptionFile": "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/chapter-12-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/excalidraw/chapter-12-all-scenes.excalidraw",
+        "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "12-Chapter-12-Advanced-SCDs-Type-3-4-6-Hybrid/scripts/chapter-12-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-13",
+      "chapterNumber": 13,
+      "phase": "Phase 3 · Intermediate Engineering",
+      "level": "Intermediate",
+      "title": "Data Vault 2.0 Architecture (Enterprise Scale)",
+      "coreConcepts": "Hubs, Links, Satellites, hash keys, and full auditability explained step by step.",
+      "estimatedMinutes": 13,
+      "folder": "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale",
+      "notesFile": "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/chapter-13-notes.md",
+      "youtubeDescriptionFile": "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/chapter-13-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/excalidraw/chapter-13-all-scenes.excalidraw",
+        "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "13-Chapter-13-Data-Vault-2-0-Architecture-Enterprise-Scale/scripts/chapter-13-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-14",
+      "chapterNumber": 14,
+      "phase": "Phase 3 · Intermediate Engineering",
+      "level": "Intermediate",
+      "title": "Data Extraction & Change Data Capture (CDC)",
+      "coreConcepts": "Full load vs incremental load, high-watermarks, and log-based CDC without slowing source apps.",
+      "estimatedMinutes": 11,
+      "folder": "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC",
+      "notesFile": "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/chapter-14-notes.md",
+      "youtubeDescriptionFile": "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/chapter-14-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/excalidraw/chapter-14-all-scenes.excalidraw",
+        "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "14-Chapter-14-Data-Extraction-and-Change-Data-Capture-CDC/scripts/chapter-14-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-15",
+      "chapterNumber": 15,
+      "phase": "Phase 3 · Intermediate Engineering",
+      "level": "Intermediate",
+      "title": "Data Staging, Cleansing & Standardization",
+      "coreConcepts": "Landing zones, handling nulls, deduplication, currency/date cleanup, and error quarantine tables.",
+      "estimatedMinutes": 10,
+      "folder": "15-Chapter-15-Data-Staging-Cleansing-and-Standardization",
+      "notesFile": "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/chapter-15-notes.md",
+      "youtubeDescriptionFile": "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/chapter-15-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/excalidraw/chapter-15-all-scenes.excalidraw",
+        "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "15-Chapter-15-Data-Staging-Cleansing-and-Standardization/scripts/chapter-15-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-16",
+      "chapterNumber": 16,
+      "phase": "Phase 3 · Intermediate Engineering",
+      "level": "Intermediate",
+      "title": "Data Loading Strategies (Truncate, Merge, Append)",
+      "coreConcepts": "UPSERT/MERGE patterns, safe re-runs (idempotency), and late-arriving facts/dimensions.",
+      "estimatedMinutes": 11,
+      "folder": "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append",
+      "notesFile": "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/chapter-16-notes.md",
+      "youtubeDescriptionFile": "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/chapter-16-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/excalidraw/chapter-16-all-scenes.excalidraw",
+        "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "16-Chapter-16-Data-Loading-Strategies-Truncate-Merge-Append/scripts/chapter-16-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-17",
+      "chapterNumber": 17,
+      "phase": "Phase 3 · Intermediate Engineering",
+      "level": "Intermediate",
+      "title": "Columnar vs. Row-Oriented Storage Internals",
+      "coreConcepts": "Visual Data Pages (1:100 vs 1:200), Dictionary encoding, compression, and micro-partition skipping.",
+      "estimatedMinutes": 12,
+      "folder": "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals",
+      "notesFile": "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/chapter-17-notes.md",
+      "youtubeDescriptionFile": "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/chapter-17-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/excalidraw/chapter-17-all-scenes.excalidraw",
+        "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "17-Chapter-17-Columnar-vs-Row-Oriented-Storage-Internals/scripts/chapter-17-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-18",
+      "chapterNumber": 18,
+      "phase": "Phase 3 · Intermediate Engineering",
+      "level": "Intermediate",
+      "title": "Partitioning, Clustering & Indexing",
+      "coreConcepts": "Splitting huge tables for instant pruning and avoiding expensive full table scans.",
+      "estimatedMinutes": 10,
+      "folder": "18-Chapter-18-Partitioning-Clustering-and-Indexing",
+      "notesFile": "18-Chapter-18-Partitioning-Clustering-and-Indexing/chapter-18-notes.md",
+      "youtubeDescriptionFile": "18-Chapter-18-Partitioning-Clustering-and-Indexing/chapter-18-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "18-Chapter-18-Partitioning-Clustering-and-Indexing/excalidraw/chapter-18-all-scenes.excalidraw",
+        "18-Chapter-18-Partitioning-Clustering-and-Indexing/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "18-Chapter-18-Partitioning-Clustering-and-Indexing/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "18-Chapter-18-Partitioning-Clustering-and-Indexing/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "18-Chapter-18-Partitioning-Clustering-and-Indexing/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "18-Chapter-18-Partitioning-Clustering-and-Indexing/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "18-Chapter-18-Partitioning-Clustering-and-Indexing/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "18-Chapter-18-Partitioning-Clustering-and-Indexing/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "18-Chapter-18-Partitioning-Clustering-and-Indexing/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "18-Chapter-18-Partitioning-Clustering-and-Indexing/scripts/chapter-18-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-19",
+      "chapterNumber": 19,
+      "phase": "Phase 3 · Intermediate Engineering",
+      "level": "Intermediate",
+      "title": "OLAP Operations & Multi-Dimensional Cubes",
+      "coreConcepts": "Roll-up, Drill-down, Slice, Dice, Pivot visualized on real sales grids.",
+      "estimatedMinutes": 9,
+      "folder": "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes",
+      "notesFile": "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/chapter-19-notes.md",
+      "youtubeDescriptionFile": "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/chapter-19-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/excalidraw/chapter-19-all-scenes.excalidraw",
+        "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "19-Chapter-19-OLAP-Operations-and-Multi-Dimensional-Cubes/scripts/chapter-19-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-20",
+      "chapterNumber": 20,
+      "phase": "Phase 3 · Intermediate Engineering",
+      "level": "Intermediate",
+      "title": "Materialized Views, Aggregations & Caching",
+      "coreConcepts": "Pre-computing heavy joins and how result caching gives sub-second dashboards.",
+      "estimatedMinutes": 10,
+      "folder": "20-Chapter-20-Materialized-Views-Aggregations-and-Caching",
+      "notesFile": "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/chapter-20-notes.md",
+      "youtubeDescriptionFile": "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/chapter-20-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/excalidraw/chapter-20-all-scenes.excalidraw",
+        "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "20-Chapter-20-Materialized-Views-Aggregations-and-Caching/scripts/chapter-20-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-21",
+      "chapterNumber": 21,
+      "phase": "Phase 4 · Production Mastery",
+      "level": "Advanced",
+      "title": "Metadata Management & Data Lineage",
+      "coreConcepts": "Business vs technical metadata, column-level lineage, and upstream/downstream impact checks.",
+      "estimatedMinutes": 10,
+      "folder": "21-Chapter-21-Metadata-Management-and-Data-Lineage",
+      "notesFile": "21-Chapter-21-Metadata-Management-and-Data-Lineage/chapter-21-notes.md",
+      "youtubeDescriptionFile": "21-Chapter-21-Metadata-Management-and-Data-Lineage/chapter-21-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "21-Chapter-21-Metadata-Management-and-Data-Lineage/excalidraw/chapter-21-all-scenes.excalidraw",
+        "21-Chapter-21-Metadata-Management-and-Data-Lineage/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "21-Chapter-21-Metadata-Management-and-Data-Lineage/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "21-Chapter-21-Metadata-Management-and-Data-Lineage/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "21-Chapter-21-Metadata-Management-and-Data-Lineage/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "21-Chapter-21-Metadata-Management-and-Data-Lineage/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "21-Chapter-21-Metadata-Management-and-Data-Lineage/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "21-Chapter-21-Metadata-Management-and-Data-Lineage/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "21-Chapter-21-Metadata-Management-and-Data-Lineage/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "21-Chapter-21-Metadata-Management-and-Data-Lineage/scripts/chapter-21-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-22",
+      "chapterNumber": 22,
+      "phase": "Phase 4 · Production Mastery",
+      "level": "Advanced",
+      "title": "Data Quality, Validation & Reconciliation",
+      "coreConcepts": "Row-count checks, dollar-total reconciliation, schema drift alerts, and exception tables.",
+      "estimatedMinutes": 10,
+      "folder": "22-Chapter-22-Data-Quality-Validation-and-Reconciliation",
+      "notesFile": "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/chapter-22-notes.md",
+      "youtubeDescriptionFile": "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/chapter-22-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/excalidraw/chapter-22-all-scenes.excalidraw",
+        "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "22-Chapter-22-Data-Quality-Validation-and-Reconciliation/scripts/chapter-22-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-23",
+      "chapterNumber": 23,
+      "phase": "Phase 4 · Production Mastery",
+      "level": "Advanced",
+      "title": "Data Governance, Security & Compliance",
+      "coreConcepts": "Role-Based Access Control (RBAC), column masking, row security, and protecting PII.",
+      "estimatedMinutes": 11,
+      "folder": "23-Chapter-23-Data-Governance-Security-and-Compliance",
+      "notesFile": "23-Chapter-23-Data-Governance-Security-and-Compliance/chapter-23-notes.md",
+      "youtubeDescriptionFile": "23-Chapter-23-Data-Governance-Security-and-Compliance/chapter-23-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "23-Chapter-23-Data-Governance-Security-and-Compliance/excalidraw/chapter-23-all-scenes.excalidraw",
+        "23-Chapter-23-Data-Governance-Security-and-Compliance/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "23-Chapter-23-Data-Governance-Security-and-Compliance/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "23-Chapter-23-Data-Governance-Security-and-Compliance/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "23-Chapter-23-Data-Governance-Security-and-Compliance/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "23-Chapter-23-Data-Governance-Security-and-Compliance/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "23-Chapter-23-Data-Governance-Security-and-Compliance/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "23-Chapter-23-Data-Governance-Security-and-Compliance/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "23-Chapter-23-Data-Governance-Security-and-Compliance/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "23-Chapter-23-Data-Governance-Security-and-Compliance/scripts/chapter-23-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-24",
+      "chapterNumber": 24,
+      "phase": "Phase 4 · Production Mastery",
+      "level": "Advanced",
+      "title": "End-to-End Case Study 1: E-Commerce DWH",
+      "coreConcepts": "Designing the complete Star Schema, SCD Type 2, and daily pipeline from raw orders to Power BI.",
+      "estimatedMinutes": 13,
+      "folder": "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH",
+      "notesFile": "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/chapter-24-notes.md",
+      "youtubeDescriptionFile": "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/chapter-24-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/excalidraw/chapter-24-all-scenes.excalidraw",
+        "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "24-Chapter-24-End-to-End-Case-Study-1-E-Commerce-DWH/scripts/chapter-24-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-25",
+      "chapterNumber": 25,
+      "phase": "Phase 4 · Production Mastery",
+      "level": "Advanced",
+      "title": "End-to-End Case Study 2: Fintech / Loan DWH",
+      "coreConcepts": "Daily balances, payment transactions, audit history, and financial reconciliation.",
+      "estimatedMinutes": 14,
+      "folder": "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH",
+      "notesFile": "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/chapter-25-notes.md",
+      "youtubeDescriptionFile": "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/chapter-25-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/excalidraw/chapter-25-all-scenes.excalidraw",
+        "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "25-Chapter-25-End-to-End-Case-Study-2-Fintech-Loan-DWH/scripts/chapter-25-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    },
+    {
+      "topicId": "day-26",
+      "chapterNumber": 26,
+      "phase": "Phase 4 · Production Mastery",
+      "level": "Advanced",
+      "title": "Connecting DWH to Informatica, SQL, Snowflake & dbt",
+      "coreConcepts": "How everything in Data Warehousing comes together across Informatica, SQL, Snowflake, and dbt.",
+      "estimatedMinutes": 12,
+      "folder": "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt",
+      "notesFile": "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/chapter-26-notes.md",
+      "youtubeDescriptionFile": "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/chapter-26-youtube-description.txt",
+      "excalidrawDiagrams": [
+        "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/excalidraw/chapter-26-all-scenes.excalidraw",
+        "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/excalidraw/scene-01-Introduction-and-Everyday-Analogy.excalidraw",
+        "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/excalidraw/scene-02-Core-Concept-and-Mental-Model.excalidraw",
+        "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/excalidraw/scene-03-Step-by-Step-Syntax-and-Execution.excalidraw",
+        "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/excalidraw/scene-04-Row-by-Row-Visual-Trace.excalidraw",
+        "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/excalidraw/scene-05-Engine-Internals-and-Edge-Cases.excalidraw",
+        "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/excalidraw/scene-06-Real-World-Business-Workflow.excalidraw",
+        "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/excalidraw/scene-07-Common-Mistakes-and-Best-Practices.excalidraw",
+        "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/excalidraw/scene-08-Chapter-Recap-and-Next-Steps.excalidraw"
+      ],
+      "scripts": [
+        "26-Chapter-26-Connecting-DWH-to-Informatica-SQL-Snowflake-and-dbt/scripts/chapter-26-scripts.sql"
+      ],
+      "sampleDataFiles": []
+    }
+  ]
+}

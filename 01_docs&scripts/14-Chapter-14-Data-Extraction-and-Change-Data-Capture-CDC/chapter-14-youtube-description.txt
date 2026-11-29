@@ -1,0 +1,39 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 14 focuses on Data Extraction & Change Data Capture (CDC).
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Full extraction works well for small dimensions under 100k rows
+- High-watermark incremental loads filter on updated_at or auto-incrementing IDs
+- Log-based CDC reads transaction logs directly with minimal impact on live apps
+- Hard deletes require CDC logs or periodic key reconciliation to catch
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:02 Core Concept & Mental Model
+03:34 Step-by-Step Syntax & Execution
+05:17 Row-by-Row Visual Trace
+06:53 Engine Internals & Edge Cases
+08:08 Real-World Business Workflow
+09:28 Common Mistakes & Best Practices
+10:44 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS source_change_stream (op VARCHAR(100), id INT, updated_at VARCHAR(100));
+INSERT INTO source_change_stream (op, id, updated_at) VALUES ('INSERT', 501, '10:01:00'), ('UPDATE', 102, '10:04:12'), ('DELETE', 088, '10:06:45');
+CREATE TABLE IF NOT EXISTS extraction_strategy (method VARCHAR(100), source_load VARCHAR(100), captures_delete VARCHAR(100));
+INSERT INTO extraction_strategy (method, source_load, captures_delete) VALUES ('Full Load', 'High on big tbl', 'Yes'), ('Watermark', 'Medium', 'No (Soft del)'), ('Log CDC', 'Near Zero', 'Yes');
+-- 2. Practice Queries
+-- High-Watermark Incremental:
+SELECT * FROM orders
+WHERE updated_at  :last_run_watermark;
+-- Log-Based CDC reads DB WAL / redo logs;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

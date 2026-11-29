@@ -1,0 +1,36 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 13 focuses on Data Vault 2.0 Architecture (Enterprise Scale).
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Data Vault 2.0 separates Business Keys (Hubs), Relationships (Links), and Context (Satellites)
+- Hash Keys allow parallel loading without waiting on surrogate key sequence lookups
+- Satellites use HashDiff to append historical changes with 100% audit lineage
+- Information Marts (Star Schemas) sit on top of Data Vault for fast BI reporting
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+01:57 Core Concept & Mental Model
+03:25 Step-by-Step Syntax & Execution
+05:06 Row-by-Row Visual Trace
+06:40 Engine Internals & Edge Cases
+07:54 Real-World Business Workflow
+09:16 Common Mistakes & Best Practices
+10:32 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS raw_enterprise_feeds (feed VARCHAR(100), key VARCHAR(100), attr VARCHAR(100));
+INSERT INTO raw_enterprise_feeds (feed, key, attr) VALUES ('CRM', 'C-10', 'Email'), ('Billing', 'C-10', 'Plan'), ('Orders', 'O-99', 'C-10 + P-5');
+CREATE TABLE IF NOT EXISTS vault_layer_purpose (entity VARCHAR(100), stores VARCHAR(100), update_mode VARCHAR(100));
+INSERT INTO vault_layer_purpose (entity, stores, update_mode) VALUES ('Hub', 'Business Keys', 'Insert Only'), ('Link', 'Relationships', 'Insert Only'), ('Satellite', 'History + HashDiff', 'Insert Only');
+-- 2. Practice Queries
+SELECT * FROM raw_enterprise_feeds;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

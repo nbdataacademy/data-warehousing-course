@@ -1,0 +1,41 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 8 focuses on Dimension Tables & Surrogate Keys.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Surrogate Keys insulate your warehouse from source ID collisions, renumbering, and history tracking
+- Role-Playing dimensions let one dim_date serve Order Date, Ship Date, and Delivery Date
+- Degenerate dimensions keep invoice/order numbers right on the Fact table without a separate table
+- Junk dimensions combine small low-cardinality flags into one tidy dimension table
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:04 Core Concept & Mental Model
+03:34 Step-by-Step Syntax & Execution
+05:14 Row-by-Row Visual Trace
+06:50 Engine Internals & Edge Cases
+08:04 Real-World Business Workflow
+09:22 Common Mistakes & Best Practices
+10:36 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS two_source_systems (src VARCHAR(100), src_id INT, name VARCHAR(100));
+INSERT INTO two_source_systems (src, src_id, name) VALUES ('CRM', 101, 'Priya Nair'), ('ERP', 101, 'TechCorp'), ('Web', 101, 'GuestUser');
+CREATE TABLE IF NOT EXISTS dim_customer (cust_sk INT, src VARCHAR(100), nat_id INT, name VARCHAR(100));
+INSERT INTO dim_customer (cust_sk, src, nat_id, name) VALUES (1, 'CRM', 101, 'Priya Nair'), (2, 'ERP', 101, 'TechCorp'), (3, 'Web', 101, 'GuestUser');
+-- 2. Practice Queries
+CREATE TABLE dim_customer (
+  customer_sk INT PRIMARY KEY,
+  source_sys  VARCHAR(10),
+  source_id   INT,  -- Natural Key
+  full_name   VARCHAR(100)
+);
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

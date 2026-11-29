@@ -1,0 +1,36 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 2 focuses on Core Components of a Data Warehouse.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- A Data Warehouse has 4 core zones: Sources, Staging, ETL Engine, and Presentation/BI
+- Staging protects live OLTP databases and stores raw snapshots for safe reruns
+- ETL engines like Informatica clean, standardize, and deduplicate before loading
+- Metadata tracks table lineage, refresh times, and column definitions across every layer
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+02:03 Core Concept & Mental Model
+03:44 Step-by-Step Syntax & Execution
+05:21 Row-by-Row Visual Trace
+06:52 Engine Internals & Edge Cases
+08:07 Real-World Business Workflow
+09:22 Common Mistakes & Best Practices
+10:34 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS raw_source_orders (ord_id INT, cust VARCHAR(100), city VARCHAR(100), amt DECIMAL(10, 2));
+INSERT INTO raw_source_orders (ord_id, cust, city, amt) VALUES (101, 'ananya', 'hyd', 450.00), (102, 'Rahul', 'BLR', 1200.50), (103, 'Rahul', 'BLR', 1200.50);
+CREATE TABLE IF NOT EXISTS warehouse_fact_sales (cust_sk INT, city VARCHAR(100), net_amt DECIMAL(10, 2));
+INSERT INTO warehouse_fact_sales (cust_sk, city, net_amt) VALUES (1001, 'Hyderabad', 450.00), (1002, 'Bengaluru', 1200.50);
+-- 2. Practice Queries
+SELECT * FROM raw_source_orders;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

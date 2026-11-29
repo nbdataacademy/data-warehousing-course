@@ -1,0 +1,41 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 10 focuses on Fact Constellation (Galaxy Schema).
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- A Fact Constellation (Galaxy Schema) links multiple Fact tables through shared Conformed Dimensions
+- Never join two Fact tables directly row-to-row because different grains cause row explosion
+- Use Drill-Across CTEs: aggregate each Fact table at the shared dimension level first
+- Conformed dim_date and dim_product keep KPIs consistent across Sales, Inventory, and Shipping
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+01:52 Core Concept & Mental Model
+03:31 Step-by-Step Syntax & Execution
+05:16 Row-by-Row Visual Trace
+06:43 Engine Internals & Edge Cases
+07:57 Real-World Business Workflow
+09:22 Common Mistakes & Best Practices
+10:36 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS fact_sales (date_sk INT, prod_sk VARCHAR(100), sold_qty INT);
+INSERT INTO fact_sales (date_sk, prod_sk, sold_qty) VALUES (20260101, 'P1', 15), (20260102, 'P1', 0);
+CREATE TABLE IF NOT EXISTS fact_inventory (date_sk INT, prod_sk VARCHAR(100), on_hand INT);
+INSERT INTO fact_inventory (date_sk, prod_sk, on_hand) VALUES (20260101, 'P1', 40), (20260102, 'P1', 0);
+CREATE TABLE IF NOT EXISTS combined_sales_stock (product VARCHAR(100), sold_qty INT, min_stock VARCHAR(100));
+INSERT INTO combined_sales_stock (product, sold_qty, min_stock) VALUES ('Laptop Pro', 15, '0 (Stockout)');
+-- 2. Practice Queries
+WITH s AS (SELECT prod_sk, SUM(sold_qty) qty FROM fact_sales GROUP BY 1),
+     i AS (SELECT prod_sk, MIN(on_hand) stk FROM fact_inventory GROUP BY 1)
+SELECT p.name, s.qty, i.stk
+FROM dim_product p LEFT JOIN s ... LEFT JOIN i ...;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)

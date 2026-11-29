@@ -1,0 +1,36 @@
+In our Data Warehousing playlist on NB Data Academy, Chapter 7 focuses on Fact Tables Deep Dive.
+Watch step-by-step whiteboard diagrams, row-by-row traces, and practical examples explained clearly from scratch.
+
+What you will learn in this chapter:
+- Transaction facts record events; Periodic Snapshots record state at intervals; Accumulating Snapshots track workflows
+- Additive measures sum across all dimensions; Semi-Additive measures cannot sum across Time
+- Non-Additive ratios like margin % must be calculated from SUM(profit)/SUM(sales), never summed
+- Factless fact tables capture events with no numeric amount, such as student attendance
+
+Chapters:
+00:00 Introduction & Everyday Analogy
+01:56 Core Concept & Mental Model
+03:24 Step-by-Step Syntax & Execution
+04:57 Row-by-Row Visual Trace
+06:33 Engine Internals & Edge Cases
+07:46 Real-World Business Workflow
+08:59 Common Mistakes & Best Practices
+10:13 Chapter Recap & Next Steps
+
+Practice SQL Scripts (Copy, Paste & Run):
+-- 1. Table Setup & Sample Data
+CREATE TABLE IF NOT EXISTS account_balances (date VARCHAR(100), acct VARCHAR(100), balance INT);
+INSERT INTO account_balances (date, acct, balance) VALUES ('Jan 01', 'A-1', 1000), ('Jan 02', 'A-1', 1000), ('Jan 03', 'A-1', 1200);
+CREATE TABLE IF NOT EXISTS fact_types_summary (fact_type VARCHAR(100), row_meaning VARCHAR(100), example VARCHAR(100));
+INSERT INTO fact_types_summary (fact_type, row_meaning, example) VALUES ('Transaction', '1 event', 'Order Line'), ('Periodic', 'End of day/mo', 'Inventory'), ('Accumulating', 'Lifecycle', 'Loan Claim');
+-- 2. Practice Queries
+SELECT * FROM account_balances;
+
+If you found this video helpful, please hit the Like button and share it with friends and colleagues learning SQL, data warehousing, and data engineering!
+Subscribe to NB Data Academy for more videos, and activate the bell icon to get notified when new chapters go live.
+
+Structured Training, Mock Interviews & 1-on-1 Mentorship:
+- Website: https://nbdataacademy.com
+- Instagram: https://instagram.com/nbdataacademy (@nbdataacademy)
+- Topmate (Mock Interviews & 1:1 Mentorship): https://topmate.io/nagendrababu_lakavathu
+- Instructor: Nagendrababu Lakavathu (follow me on LinkedIn - https://www.linkedin.com/in/nagendrababu-lakavathu/)
